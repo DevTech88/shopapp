@@ -20,7 +20,7 @@ gem "cssbundling-rails"
 gem "tailwindcss-rails"
 
 # Use Active Job for background jobs [https://guides.rubyonrails.org/active_job_basics.html]
-gem "activejob", "~> 7.2.2"
+gem "activejob", "~> 7.2.3"
 
 # Use Active Storage for file uploads [https://guides.rubyonrails.org/active_storage_overview.html]
 gem "activestorage", "~> 7.2.2"
