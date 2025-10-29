@@ -23,7 +23,7 @@ gem "tailwindcss-rails"
 gem "activejob", "~> 7.2.2"
 
 # Use Active Storage for file uploads [https://guides.rubyonrails.org/active_storage_overview.html]
-gem "activestorage", "~> 7.2.2"
+gem "activestorage", "~> 7.2.3"
 # Use Redis adapter to run Action Cable in production
 # gem "redis", ">= 4.0.1"
 
